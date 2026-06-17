@@ -1,0 +1,5 @@
+name: HeavyDupeFixer
+version: '${project.version}'
+main: org.bikyx.heavydupefixer.HeavyDupeFixer
+api-version: '1.16'
+authors: [ bikyx ]
